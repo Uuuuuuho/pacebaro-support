@@ -1,10 +1,10 @@
 :root {
-  color-scheme: dark;
-  --page: #0e1218;
-  --surface: #171d26;
-  --line: #303843;
-  --muted: #b9c4ce;
-  --accent: #c4ff66;
+  color-scheme: light;
+  --page: #f6f5f1;
+  --surface: #ffffff;
+  --line: #dedfeb;
+  --muted: #555975;
+  --accent: #403ac8;
 }
 * { box-sizing: border-box; }
 body {
@@ -12,7 +12,7 @@ body {
   max-width: 50rem;
   padding: 0 1.25rem;
   background: var(--page);
-  color: #f4f6fa;
+  color: #202143;
   font: 1rem/1.7 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
   overflow-wrap: anywhere;
 }
@@ -33,21 +33,29 @@ h1 { font-size: clamp(2rem, 7vw, 3rem); margin: .65rem 0; letter-spacing: -.04em
 h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
 p { margin: .4rem 0; }
 main { padding: clamp(1.25rem, 5vw, 2.5rem) 0 .5rem; }
-.intro { margin-bottom: 2rem; color: var(--muted); font-size: 1.1rem; }
-.draft {
-  display: inline-block;
-  margin: 0;
-  padding: .18rem .7rem;
+.intro { margin-bottom: 1rem; color: var(--muted); font-size: 1.1rem; }
+time { color: var(--muted); font-size: .94rem; }
+.contact {
+  display: inline-flex;
+  align-items: center;
+  gap: .85rem;
+  min-height: 2.75rem;
+  padding: .1rem 1.2rem;
+  margin: 0 0 1.1rem;
   border-radius: 2rem;
-  font-size: .85rem;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
   font-weight: 650;
-  color: var(--accent);
-  background: #26331d;
 }
+.contact span { color: #ffb893; font-size: 1.25rem; }
+.address { font-weight: 650; margin-bottom: 1rem; }
+#contact { scroll-margin-top: 1rem; }
+#contact:target { outline: 2px solid var(--accent); }
 .website { font-size: .94rem; }
 .website h2 { font-size: 1.05rem; color: var(--muted); }
 .website a { display: inline-block; padding-block: .28rem; }
-details strong { color: #f4f6fa; }
+details strong { color: #202143; }
 details[open] summary { color: var(--accent); }
 section { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: 1.45rem; }
 section p, details p, footer { color: var(--muted); }
